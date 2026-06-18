@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --background: 220 34% 8%;
+  --foreground: 210 40% 96%;
+  --card: 220 30% 11%;
+  --card-foreground: 210 40% 96%;
+  --popover: 220 28% 10%;
+  --popover-foreground: 210 40% 96%;
+  --primary: 196 85% 57%;
+  --primary-foreground: 220 47% 10%;
+  --secondary: 217 24% 16%;
+  --secondary-foreground: 210 40% 96%;
+  --muted: 217 24% 16%;
+  --muted-foreground: 215 20% 70%;
+  --accent: 208 40% 16%;
+  --accent-foreground: 210 40% 96%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 210 40% 96%;
+  --border: 216 26% 20%;
+  --input: 216 26% 20%;
+  --ring: 196 85% 57%;
+  --radius: 1rem;
+}
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: Aptos, "Segoe UI Variable", "Segoe UI", sans-serif;
+  font-feature-settings: "ss01" 1, "ss03" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code,
+pre {
+  font-family:
+    "Cascadia Code",
+    "JetBrains Mono",
+    "SFMono-Regular",
+    ui-monospace,
+    monospace;
+}
+
+.shadow-panel {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
