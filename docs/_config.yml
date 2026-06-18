@@ -1,9 +1,15 @@
 title: ADMX Viewer
 description: Browse local ADMX policies and export enforceable configurations
-theme: just-the-docs
+url: https://dsebastien.github.io
+baseurl: /admx-viewer
+
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+
 color_scheme: dark
 search_enabled: true
-url: https://dsebastien.github.io/admx-viewer
 
 aux_links:
   GitHub Repository: https://github.com/dsebastien/admx-viewer
