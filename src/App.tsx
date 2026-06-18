@@ -585,8 +585,8 @@ export default function App() {
                 </div>
                 <Badge variant="muted">{listEntries.length}</Badge>
               </div>
-              <ScrollArea className="h-full pr-2">
-                <div className="space-y-2">
+              <ScrollArea className="h-full">
+                <div className="space-y-2 pr-3">
                   {listEntries.length > 0 ? (
                     listEntries.map((entry) => (
                       <button
