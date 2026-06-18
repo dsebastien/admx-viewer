@@ -58,3 +58,4 @@ build.ts  Bun production build entry
 ```
 
 More implementation detail lives in [DEVELOPMENT.md](./DEVELOPMENT.md).
+User documentation lives in [docs/](./docs/README.md).
